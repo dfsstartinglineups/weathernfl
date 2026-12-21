@@ -58,6 +58,26 @@
   {
     "@context": "https://schema.org",
     "@type": "SportsEvent",
+    "name": "Dallas Cowboys at Los Angeles Rams",
+    "description": "This game is played indoors (dome or retractable roof). Weather conditions will not directly impact the field.",
+    "startDate": "2026-12-20T21:25Z",
+    "location": {
+      "@type": "Place",
+      "name": "SoFi Stadium",
+      "address": "Inglewood, CA"
+    },
+    "homeTeam": {
+      "@type": "SportsTeam",
+      "name": "Los Angeles Rams"
+    },
+    "awayTeam": {
+      "@type": "SportsTeam",
+      "name": "Dallas Cowboys"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsEvent",
     "name": "Miami Dolphins at Green Bay Packers",
     "description": "Expect temperatures around 36\u00b0F at kickoff with 11 mph winds. Conditions look mostly clear with a minimal chance of rain.",
     "startDate": "2026-12-20T18:00Z",
@@ -99,7 +119,7 @@
     "@context": "https://schema.org",
     "@type": "SportsEvent",
     "name": "Cleveland Browns at New York Giants",
-    "description": "Expect temperatures around 41\u00b0F at kickoff with 8 mph winds. Conditions look mostly clear with a minimal chance of rain.",
+    "description": "Expect temperatures around 42\u00b0F at kickoff with 8 mph winds. Conditions look mostly clear with a minimal chance of rain.",
     "startDate": "2026-12-20T18:00Z",
     "location": {
       "@type": "Place",
@@ -238,26 +258,6 @@
   {
     "@context": "https://schema.org",
     "@type": "SportsEvent",
-    "name": "Dallas Cowboys at Los Angeles Rams",
-    "description": "This game is played indoors (dome or retractable roof). Weather conditions will not directly impact the field.",
-    "startDate": "2026-12-20T21:25Z",
-    "location": {
-      "@type": "Place",
-      "name": "SoFi Stadium",
-      "address": "Inglewood, CA"
-    },
-    "homeTeam": {
-      "@type": "SportsTeam",
-      "name": "Los Angeles Rams"
-    },
-    "awayTeam": {
-      "@type": "SportsTeam",
-      "name": "Dallas Cowboys"
-    }
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "SportsEvent",
     "name": "Detroit Lions at Minnesota Vikings",
     "description": "This game is played indoors (dome or retractable roof). Weather conditions will not directly impact the field.",
     "startDate": "2026-12-21T01:20Z",
@@ -319,7 +319,7 @@
     "@context": "https://schema.org",
     "@type": "SportsEvent",
     "name": "Chicago Bears at Buffalo Bills",
-    "description": "Expect temperatures around 31\u00b0F at kickoff with 9 mph winds. Conditions look mostly clear with a minimal chance of rain.",
+    "description": "Expect temperatures around 31\u00b0F at kickoff with 11 mph winds. Conditions look mostly clear with a minimal chance of rain.",
     "startDate": "2026-12-20T01:20Z",
     "location": {
       "@type": "Place",
@@ -472,7 +472,7 @@
             <!-- RIBBON VIEW -->
             <div class="ribbon-view p-2 position-relative" onclick="toggleSingleCard(event, '401873137')" style="cursor: pointer; display: block;">
                 <div class="d-flex align-items-center mb-1">
-                    <span class="badge bg-success text-white border-success flex-shrink-0 px-2 py-1" style="font-size: 0.65rem;">0:29 - 4th</span>
+                    <span class="badge bg-secondary text-white border-secondary flex-shrink-0 px-2 py-1" style="font-size: 0.65rem;">FINAL</span>
                     <div class="fw-bold text-dark text-center flex-grow-1 ms-2" style="font-size: 0.75rem; letter-spacing: 0.2px;">
                         Roof Closed 🌡️70°
                     </div>
@@ -495,7 +495,7 @@
             <div class="full-card-view" onclick="toggleSingleCard(event, '401873137')" style="cursor: pointer; display: none;">
                 <div class="card-body px-2 pt-2 pb-2"> 
                     <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="badge bg-success text-white border-success">0:29 - 4th</span>
+                        <span class="badge bg-secondary text-white border-secondary">FINAL</span>
                         <span class="stadium-name text-truncate text-end flex-grow-1 ms-2" style="font-size: 0.8rem; font-weight: 600;">Allegiant Stadium</span>
                     </div>
                     <div class="d-flex justify-content-between align-items-center px-1 mb-1">
@@ -522,6 +522,75 @@
             </div>
             <div class="mt-2 mb-2">
                 <button class="btn btn-sm btn-outline-primary w-100 py-1 fw-bold" style="font-size: 0.8rem;" onclick="showRadar('https://embed.windy.com/embed2.html?lat=36.0909&lon=-115.1833&detailLat=36.0909&detailLon=-115.1833&width=650&height=450&zoom=11&level=surface&overlay=rain&product=ecmwf&menu=&message=&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=mph&metricTemp=%C2%B0F&radarRange=-1', 'Allegiant Stadium')">🗺️ View Live Radar Map</button>
+            </div>
+            <div class="analysis-box">
+                <span class="analysis-title">✨ Weather Impact</span>
+                ✅ <b>Dome Environment:</b> Controlled climate with zero weather impact. Perfect passing conditions.
+            </div>
+        
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+
+    <div class="col-md-6 col-lg-4 col-xl-3 mb-3 px-1" id="game-401873136">
+        <div class="card game-card shadow-sm  bg-weather-roof" style="overflow: hidden;">
+            
+            <!-- RIBBON VIEW -->
+            <div class="ribbon-view p-2 position-relative" onclick="toggleSingleCard(event, '401873136')" style="cursor: pointer; display: block;">
+                <div class="d-flex align-items-center mb-1">
+                    <span class="badge bg-secondary text-white border-secondary flex-shrink-0 px-2 py-1" style="font-size: 0.65rem;">FINAL</span>
+                    <div class="fw-bold text-dark text-center flex-grow-1 ms-2" style="font-size: 0.75rem; letter-spacing: 0.2px;">
+                        Roof Closed 🌡️70°
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mt-1" style="gap: 4px;">
+                    <div class="d-flex align-items-center flex-shrink-0" style="gap: 3px;">
+                        <img src="https://a.espncdn.com/i/teamlogos/nfl/500/dal.png" style="width: 16px; height: 16px; object-fit: contain;" onerror="this.style.display='none'">
+                        <span class="fw-bold text-dark lh-1" style="font-size: 0.75rem;">Cowboys</span>
+                    </div>
+                    <span class="fw-bold text-muted flex-shrink-0 lh-1" style="font-size: 0.7rem;">@</span>
+                    <div class="d-flex align-items-center flex-shrink-0" style="gap: 3px;">
+                        <img src="https://a.espncdn.com/i/teamlogos/nfl/500/lar.png" style="width: 16px; height: 16px; object-fit: contain;" onerror="this.style.display='none'">
+                        <span class="fw-bold text-dark lh-1" style="font-size: 0.75rem;">Rams</span>
+                    </div>
+                    <div class="text-truncate text-end fw-bold flex-grow-1 ms-1" style="font-size: 0.7rem; opacity: 0.75;">SoFi Stadium</div>
+                </div>
+            </div>
+
+            <!-- FULL CARD VIEW -->
+            <div class="full-card-view" onclick="toggleSingleCard(event, '401873136')" style="cursor: pointer; display: none;">
+                <div class="card-body px-2 pt-2 pb-2"> 
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="badge bg-secondary text-white border-secondary">FINAL</span>
+                        <span class="stadium-name text-truncate text-end flex-grow-1 ms-2" style="font-size: 0.8rem; font-weight: 600;">SoFi Stadium</span>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center px-1 mb-1">
+                        <div class="d-flex align-items-center text-truncate" style="width: 45%; min-width: 0;"> 
+                            <img src="https://a.espncdn.com/i/teamlogos/nfl/500/dal.png" class="me-2" style="width: 24px; height: 24px; object-fit: contain;" onerror="this.style.display='none'">
+                            <div class="fw-bold lh-sm text-dark text-truncate" style="font-size: 0.95rem;">Cowboys</div>
+                        </div>
+                        <div class="text-center text-muted fw-bold" style="width: 10%; font-size: 0.8rem;">@</div>
+                        <div class="d-flex align-items-center justify-content-end text-truncate" style="width: 45%; min-width: 0;"> 
+                            <img src="https://a.espncdn.com/i/teamlogos/nfl/500/lar.png" class="me-2" style="width: 24px; height: 24px; object-fit: contain;" onerror="this.style.display='none'">
+                            <div class="fw-bold lh-sm text-dark text-truncate text-end" style="font-size: 0.95rem;">Rams</div>
+                        </div>
+                    </div>
+                    
+            <div class="weather-row row text-center align-items-center mt-2 mx-0">
+                <div class="col-3 border-end px-1"><div class="fw-bold">70°F</div><div class="small text-muted" style="font-size: 0.7rem;">Temp</div></div>
+                <div class="col-3 border-end px-1"><div class="fw-bold text-dark">⚫</div><div class="small text-muted" style="font-size: 0.7rem;">Turf</div></div>
+                <div class="col-3 border-end px-1"><div class="fw-bold text-primary" style="white-space: nowrap;">0%</div><div class="small text-muted" style="font-size: 0.7rem;">Rain</div></div>
+                <div class="col-3 px-1"><div class="fw-bold">0 <span style="font-size:0.7em">mph</span></div><span class="wind-badge bg-secondary text-white" style="font-size: 0.55rem; white-space: nowrap; display: inline-block; padding: 2px 4px;">💨</span></div>
+            </div>
+            <div class="text-center mt-2"><small class="text-muted">Indoor Conditions Controlled</small></div>
+            <div class="mt-2 px-2 text-muted fst-italic" style="font-size: 0.75rem; line-height: 1.3; text-align: center;">
+                This game is played indoors (dome or retractable roof). Weather conditions will not directly impact the field.
+            </div>
+            <div class="mt-2 mb-2">
+                <button class="btn btn-sm btn-outline-primary w-100 py-1 fw-bold" style="font-size: 0.8rem;" onclick="showRadar('https://embed.windy.com/embed2.html?lat=33.9535&lon=-118.339&detailLat=33.9535&detailLon=-118.339&width=650&height=450&zoom=11&level=surface&overlay=rain&product=ecmwf&menu=&message=&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=mph&metricTemp=%C2%B0F&radarRange=-1', 'SoFi Stadium')">🗺️ View Live Radar Map</button>
             </div>
             <div class="analysis-box">
                 <span class="analysis-title">✨ Weather Impact</span>
@@ -751,7 +820,7 @@
                 <div class="d-flex align-items-center mb-1">
                     <span class="badge bg-secondary text-white border-secondary flex-shrink-0 px-2 py-1" style="font-size: 0.65rem;">FINAL</span>
                     <div class="fw-bold text-dark text-center flex-grow-1 ms-2" style="font-size: 0.75rem; letter-spacing: 0.2px;">
-                        🌧️5% 🌡️41° 💨8mph
+                        🌧️5% 🌡️42° 💨8mph
                     </div>
                 </div>
                 <div class="d-flex align-items-center mt-1" style="gap: 4px;">
@@ -788,7 +857,7 @@
                     </div>
                     
             <div class="weather-row row text-center align-items-center mt-2 mx-0">
-                <div class="col-3 border-end px-1"><div class="fw-bold">41°F</div><div class="small text-muted" style="font-size: 0.7rem;">Temp</div></div>
+                <div class="col-3 border-end px-1"><div class="fw-bold">42°F</div><div class="small text-muted" style="font-size: 0.7rem;">Temp</div></div>
                 <div class="col-3 border-end px-1"><div class="fw-bold text-dark">⚫</div><div class="small text-muted" style="font-size: 0.7rem;">Turf</div></div>
                 <div class="col-3 border-end px-1"><div class="fw-bold text-primary" style="white-space: nowrap;">5%</div><div class="small text-muted" style="font-size: 0.7rem;">Rain</div></div>
                 <div class="col-3 px-1"><div class="fw-bold">8 <span style="font-size:0.7em">mph</span></div><span class="wind-badge bg-secondary text-white" style="font-size: 0.55rem; white-space: nowrap; display: inline-block; padding: 2px 4px;">💨</span></div>
@@ -798,14 +867,14 @@
                         <div class="hour-time">12PM</div>
                         <div class="hour-icon">⛅</div>
                         <div class="hour-pop">&nbsp;</div>
-                        <div class="hour-temp">39°</div>
+                        <div class="hour-temp">40°</div>
                     </div>
                 
                     <div class="hour-card">
                         <div class="hour-time">1PM</div>
                         <div class="hour-icon">⛅</div>
                         <div class="hour-pop">&nbsp;</div>
-                        <div class="hour-temp">41°</div>
+                        <div class="hour-temp">42°</div>
                     </div>
                 
                     <div class="hour-card">
@@ -830,7 +899,7 @@
                     </div>
                 </div>
             <div class="mt-2 px-2 text-muted fst-italic" style="font-size: 0.75rem; line-height: 1.3; text-align: center;">
-                Expect temperatures around 41°F at kickoff with 8 mph winds. Conditions look mostly clear with a minimal chance of rain.
+                Expect temperatures around 42°F at kickoff with 8 mph winds. Conditions look mostly clear with a minimal chance of rain.
             </div>
             <div class="mt-2 mb-2">
                 <button class="btn btn-sm btn-outline-primary w-100 py-1 fw-bold" style="font-size: 0.8rem;" onclick="showRadar('https://embed.windy.com/embed2.html?lat=40.8128&lon=-74.0742&detailLat=40.8128&detailLon=-74.0742&width=650&height=450&zoom=11&level=surface&overlay=rain&product=ecmwf&menu=&message=&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=mph&metricTemp=%C2%B0F&radarRange=-1', 'MetLife Stadium')">🗺️ View Live Radar Map</button>
@@ -1401,75 +1470,6 @@
     </div>
     
 
-    <div class="col-md-6 col-lg-4 col-xl-3 mb-3 px-1" id="game-401873136">
-        <div class="card game-card shadow-sm  bg-weather-roof" style="overflow: hidden;">
-            
-            <!-- RIBBON VIEW -->
-            <div class="ribbon-view p-2 position-relative" onclick="toggleSingleCard(event, '401873136')" style="cursor: pointer; display: block;">
-                <div class="d-flex align-items-center mb-1">
-                    <span class="badge bg-secondary text-white border-secondary flex-shrink-0 px-2 py-1" style="font-size: 0.65rem;">FINAL</span>
-                    <div class="fw-bold text-dark text-center flex-grow-1 ms-2" style="font-size: 0.75rem; letter-spacing: 0.2px;">
-                        Roof Closed 🌡️70°
-                    </div>
-                </div>
-                <div class="d-flex align-items-center mt-1" style="gap: 4px;">
-                    <div class="d-flex align-items-center flex-shrink-0" style="gap: 3px;">
-                        <img src="https://a.espncdn.com/i/teamlogos/nfl/500/dal.png" style="width: 16px; height: 16px; object-fit: contain;" onerror="this.style.display='none'">
-                        <span class="fw-bold text-dark lh-1" style="font-size: 0.75rem;">Cowboys</span>
-                    </div>
-                    <span class="fw-bold text-muted flex-shrink-0 lh-1" style="font-size: 0.7rem;">@</span>
-                    <div class="d-flex align-items-center flex-shrink-0" style="gap: 3px;">
-                        <img src="https://a.espncdn.com/i/teamlogos/nfl/500/lar.png" style="width: 16px; height: 16px; object-fit: contain;" onerror="this.style.display='none'">
-                        <span class="fw-bold text-dark lh-1" style="font-size: 0.75rem;">Rams</span>
-                    </div>
-                    <div class="text-truncate text-end fw-bold flex-grow-1 ms-1" style="font-size: 0.7rem; opacity: 0.75;">SoFi Stadium</div>
-                </div>
-            </div>
-
-            <!-- FULL CARD VIEW -->
-            <div class="full-card-view" onclick="toggleSingleCard(event, '401873136')" style="cursor: pointer; display: none;">
-                <div class="card-body px-2 pt-2 pb-2"> 
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="badge bg-secondary text-white border-secondary">FINAL</span>
-                        <span class="stadium-name text-truncate text-end flex-grow-1 ms-2" style="font-size: 0.8rem; font-weight: 600;">SoFi Stadium</span>
-                    </div>
-                    <div class="d-flex justify-content-between align-items-center px-1 mb-1">
-                        <div class="d-flex align-items-center text-truncate" style="width: 45%; min-width: 0;"> 
-                            <img src="https://a.espncdn.com/i/teamlogos/nfl/500/dal.png" class="me-2" style="width: 24px; height: 24px; object-fit: contain;" onerror="this.style.display='none'">
-                            <div class="fw-bold lh-sm text-dark text-truncate" style="font-size: 0.95rem;">Cowboys</div>
-                        </div>
-                        <div class="text-center text-muted fw-bold" style="width: 10%; font-size: 0.8rem;">@</div>
-                        <div class="d-flex align-items-center justify-content-end text-truncate" style="width: 45%; min-width: 0;"> 
-                            <img src="https://a.espncdn.com/i/teamlogos/nfl/500/lar.png" class="me-2" style="width: 24px; height: 24px; object-fit: contain;" onerror="this.style.display='none'">
-                            <div class="fw-bold lh-sm text-dark text-truncate text-end" style="font-size: 0.95rem;">Rams</div>
-                        </div>
-                    </div>
-                    
-            <div class="weather-row row text-center align-items-center mt-2 mx-0">
-                <div class="col-3 border-end px-1"><div class="fw-bold">70°F</div><div class="small text-muted" style="font-size: 0.7rem;">Temp</div></div>
-                <div class="col-3 border-end px-1"><div class="fw-bold text-dark">⚫</div><div class="small text-muted" style="font-size: 0.7rem;">Turf</div></div>
-                <div class="col-3 border-end px-1"><div class="fw-bold text-primary" style="white-space: nowrap;">0%</div><div class="small text-muted" style="font-size: 0.7rem;">Rain</div></div>
-                <div class="col-3 px-1"><div class="fw-bold">0 <span style="font-size:0.7em">mph</span></div><span class="wind-badge bg-secondary text-white" style="font-size: 0.55rem; white-space: nowrap; display: inline-block; padding: 2px 4px;">💨</span></div>
-            </div>
-            <div class="text-center mt-2"><small class="text-muted">Indoor Conditions Controlled</small></div>
-            <div class="mt-2 px-2 text-muted fst-italic" style="font-size: 0.75rem; line-height: 1.3; text-align: center;">
-                This game is played indoors (dome or retractable roof). Weather conditions will not directly impact the field.
-            </div>
-            <div class="mt-2 mb-2">
-                <button class="btn btn-sm btn-outline-primary w-100 py-1 fw-bold" style="font-size: 0.8rem;" onclick="showRadar('https://embed.windy.com/embed2.html?lat=33.9535&lon=-118.339&detailLat=33.9535&detailLon=-118.339&width=650&height=450&zoom=11&level=surface&overlay=rain&product=ecmwf&menu=&message=&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=mph&metricTemp=%C2%B0F&radarRange=-1', 'SoFi Stadium')">🗺️ View Live Radar Map</button>
-            </div>
-            <div class="analysis-box">
-                <span class="analysis-title">✨ Weather Impact</span>
-                ✅ <b>Dome Environment:</b> Controlled climate with zero weather impact. Perfect passing conditions.
-            </div>
-        
-                </div>
-            </div>
-
-        </div>
-    </div>
-    
-
     <div class="col-md-6 col-lg-4 col-xl-3 mb-3 px-1" id="game-401873138">
         <div class="card game-card shadow-sm  bg-weather-roof" style="overflow: hidden;">
             
@@ -1672,7 +1672,7 @@
                 <div class="d-flex align-items-center mb-1">
                     <span class="badge bg-secondary text-white border-secondary flex-shrink-0 px-2 py-1" style="font-size: 0.65rem;">FINAL</span>
                     <div class="fw-bold text-dark text-center flex-grow-1 ms-2" style="font-size: 0.75rem; letter-spacing: 0.2px;">
-                        🌧️4% 🌡️31° 💨9mph
+                        🌧️4% 🌡️31° 💨11mph
                     </div>
                 </div>
                 <div class="d-flex align-items-center mt-1" style="gap: 4px;">
@@ -1712,7 +1712,7 @@
                 <div class="col-3 border-end px-1"><div class="fw-bold">31°F</div><div class="small text-muted" style="font-size: 0.7rem;">Temp</div></div>
                 <div class="col-3 border-end px-1"><div class="fw-bold text-dark">🌱</div><div class="small text-muted" style="font-size: 0.7rem;">Grass</div></div>
                 <div class="col-3 border-end px-1"><div class="fw-bold text-primary" style="white-space: nowrap;">4%</div><div class="small text-muted" style="font-size: 0.7rem;">Rain</div></div>
-                <div class="col-3 px-1"><div class="fw-bold">9 <span style="font-size:0.7em">mph</span></div><span class="wind-badge bg-secondary text-white" style="font-size: 0.55rem; white-space: nowrap; display: inline-block; padding: 2px 4px;">💨</span></div>
+                <div class="col-3 px-1"><div class="fw-bold">11 <span style="font-size:0.7em">mph</span></div><span class="wind-badge bg-secondary text-white" style="font-size: 0.55rem; white-space: nowrap; display: inline-block; padding: 2px 4px;">💨</span></div>
             </div>
             <div class="hourly-scroll-container">
                     <div class="hour-card">
@@ -1751,7 +1751,7 @@
                     </div>
                 </div>
             <div class="mt-2 px-2 text-muted fst-italic" style="font-size: 0.75rem; line-height: 1.3; text-align: center;">
-                Expect temperatures around 31°F at kickoff with 9 mph winds. Conditions look mostly clear with a minimal chance of rain.
+                Expect temperatures around 31°F at kickoff with 11 mph winds. Conditions look mostly clear with a minimal chance of rain.
             </div>
             <div class="mt-2 mb-2">
                 <button class="btn btn-sm btn-outline-primary w-100 py-1 fw-bold" style="font-size: 0.8rem;" onclick="showRadar('https://embed.windy.com/embed2.html?lat=42.7738&lon=-78.7868&detailLat=42.7738&detailLon=-78.7868&width=650&height=450&zoom=11&level=surface&overlay=rain&product=ecmwf&menu=&message=&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=mph&metricTemp=%C2%B0F&radarRange=-1', 'Highmark Stadium')">🗺️ View Live Radar Map</button>
